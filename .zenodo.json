@@ -1,0 +1,31 @@
+{
+  "title": "Universal Subinterval Supremum Principle for One-Dimensional Schrödinger Eigenvalue Ratios and the Sharp Bessel Order Transition",
+  "version": "1.0",
+  "upload_type": "publication",
+  "publication_type": "preprint",
+  "related_identifiers": [
+    {
+      "identifier": "https://github.com/mik-tf/subinterval-supremum-bessel-eigenvalue-ratio",
+      "relation": "isSupplementedBy",
+      "scheme": "url"
+    }
+  ],
+  "description": "<p>Let Q in C(I) be a real-valued potential on a compact interval I in R with positive first Dirichlet eigenvalue lambda_1(I, Q) &gt; 0, and write R(J, W) := lambda_2(J, W)/lambda_1(J, W). We prove the universal subinterval supremum principle sup_{V &gt;= 0} R(I, Q + V) = sup_{J subseteq I} R(J, Q) &gt;= 4 without sign or convexity assumptions on Q. Applying this principle via regular exhaustion and a virial scaling identity to the Friedrichs closure of -u'' + (nu^2 - 1/4) r^{-2} u + V(r) u = lambda u on (0, 1) for nu &gt;= 0 and V in L^1_loc([0, 1)), V &gt;= 0, we establish the sharp order transition sup_{V &gt;= 0} R(nu, V) = max(4, j_{nu,2}^2 / j_{nu,1}^2), uniquely attained at V = 0 a.e. for 0 &lt;= nu &lt;= 1/2 and unattained for nu &gt; 1/2. Finally, we refute the naive all-order concave hypothesis by certifying R'(0) &gt; 0 for nu = 20 and V_c(r) = c(1 - r) in exact rational and zero-libm Q128.256 outward-rounded interval arithmetic, alongside a Lean 4 formalization of the core structural lemmas.</p>",
+  "creators": [
+    {
+      "name": "Perreault, Michaël",
+      "orcid": "0009-0003-0017-7658",
+      "affiliation": "Independent researcher"
+    }
+  ],
+  "license": "cc-by-4.0",
+  "keywords": [
+    "Schrodinger operators",
+    "eigenvalue ratios",
+    "Ashbaugh-Benguria inequality",
+    "Bessel potentials",
+    "Friedrichs extension",
+    "subinterval supremum"
+  ],
+  "language": "eng"
+}

@@ -1,0 +1,39 @@
+⚠ [6370/6376] Replayed SubintervalSupremumBesselEigenvalueRatio.Core
+warning: SubintervalSupremumBesselEigenvalueRatio/Core.lean: imports `Mathlib.Basic.Real.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: SubintervalSupremumBesselEigenvalueRatio/Core.lean: imports `Mathlib.Tactic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [6371/6376] Ran SubintervalSupremumBesselEigenvalueRatio.Core:irArts
+warning: SubintervalSupremumBesselEigenvalueRatio/Core.lean: imports `Mathlib.Basic.Real.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: SubintervalSupremumBesselEigenvalueRatio/Core.lean: imports `Mathlib.Tactic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+✔ [6372/6376] Built SubintervalSupremumBesselEigenvalueRatio.Assembly (3.6s)
+✔ [6374/6376] Built SubintervalSupremumBesselEigenvalueRatio (3.0s)
+Build completed successfully (6376 jobs).
+'SubintervalSupremumBesselEigenvalueRatio.endpoint_squeeze' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SubintervalSupremumBesselEigenvalueRatio.no_positive_wall_max' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SubintervalSupremumBesselEigenvalueRatio.envelope_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SubintervalSupremumBesselEigenvalueRatio.shell_no_stationary' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SubintervalSupremumBesselEigenvalueRatio.concave_failure' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SubintervalSupremumBesselEigenvalueRatio.wronskian_quotient_neg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SubintervalSupremumBesselEigenvalueRatio.max_ratio_strict_gt_four_not_diagonal' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SubintervalSupremumBesselEigenvalueRatio.subinterval_supremum_assembly' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SubintervalSupremumBesselEigenvalueRatio.bessel_attractive_uniqueness' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SubintervalSupremumBesselEigenvalueRatio.bessel_repulsive_supremum_four' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SubintervalSupremumBesselEigenvalueRatio.nu20_finite_step_beats_free' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SubintervalSupremumBesselEigenvalueRatio.rational_bracket_ratio_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

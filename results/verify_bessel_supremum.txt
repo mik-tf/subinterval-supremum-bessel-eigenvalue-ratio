@@ -1,0 +1,43 @@
+=== CHECK 1: Theorem 3 Exact Fraction Certificate (nu=20, V_c(r)=c(1-r)) ===
+  x0     (22.50000000): P(x)=+5.570048e-04 (+), |t_81|=8.62e-93
+  z1_lo  (25.41714081): P(x)=+1.025212e-13 (+), |t_81|=3.25e-84
+  z1_hi  (25.41714082): P(x)=-1.492175e-13 (-), |t_81|=3.25e-84
+  x_mid  (27.70000000): P(x)=-6.547564e-06 (-), |t_81|=3.66e-78
+  z2_lo  (29.96160379): P(x)=-1.536053e-15 (-), |t_81|=1.22e-72
+  z2_hi  (29.96160380): P(x)=+7.915675e-15 (+), |t_81|=1.22e-72
+  Sign pattern ['+', '+', '-', '-', '-', '+'], min|P| = 1.536e-15 > 1e-15 [PASS]
+  z1_lo : S42=3.16861895e-10, S43=2.72853133e-10, err42=1.30e-82
+  z1_hi : S42=3.16861890e-10, S43=2.72853128e-10, err42=1.30e-82
+  z2_lo : S42=4.46675874e-13, S43=3.51648304e-13, err42=4.68e-70
+  z2_hi : S42=4.46675868e-13, S43=3.51648299e-13, err42=4.68e-70
+  m1 in [0.1388894124, 0.1388894129]
+  m2 in [0.2127439061, 0.2127439064]
+  R0 in [1.3895581415, 1.3895581436]
+  m2 - R0*m1 in [0.0197489915, 0.0197489926] > 0 (lo >= 0.0197489915) [PASS]
+  Opposite slope c*r: (1-m2) - R0*(1-m1) <= -0.4093071333 < 0 [PASS]
+  FD nu=20, c= 0.5: R(c(1-r))=1.38948515 > R(0)=1.38946987 (diff=+1.527758e-05) [PASS]
+  FD nu=20, c= 2.0: R(c(1-r))=1.38953099 > R(0)=1.38946987 (diff=+6.112505e-05) [PASS]
+  FD nu=20, c= 5.0: R(c(1-r))=1.38962275 > R(0)=1.38946987 (diff=+1.528859e-04) [PASS]
+  FD nu=20, c=10.0: R(c(1-r))=1.38977588 > R(0)=1.38946987 (diff=+3.060140e-04) [PASS]
+
+=== CHECK 2: Theorem 1 Regular Subinterval Supremum Principle ===
+  attr_well  : lam1=5.3330>0, sup_J R=7.03834 at [0.00,1.00], max_V R=6.57928 <= sup_J, wall_approx=7.04156, v/u dec [PASS]
+  sign_ramp  : lam1=12.4337>0, sup_J R=4.15805 at [0.00,0.43], max_V R=3.46709 <= sup_J, wall_approx=3.92947, v/u dec [PASS]
+  cos_double : lam1=1.7215>0, sup_J R=22.67442 at [0.00,1.00], max_V R=17.72044 <= sup_J, wall_approx=22.65148, v/u dec [PASS]
+  tanh_step  : lam1=11.8612>0, sup_J R=4.80046 at [0.00,0.54], max_V R=3.67408 <= sup_J, wall_approx=4.46425, v/u dec [PASS]
+  const_5    : lam1=14.8692>0, sup_J R=4.00000 at [0.40,0.60], max_V R=2.99370 <= sup_J, wall_approx=3.22581, v/u dec [PASS]
+
+=== CHECK 3: Theorem 2 Sharp Bessel Order Transition (nu=1/2) ===
+  nu=0.00 (q=-0.2500): F(a)=[4.3965, 4.16265, 4.05972, 4.01942, 4.00377, 4.00084] [DECREASING], h=0.02 err=6.18e-07 [PASS]
+  nu=0.25 (q=-0.1875): F(a)=[4.28076, 4.11995, 4.04455, 4.01454, 4.00283, 4.00063] [DECREASING], h=0.02 err=4.64e-07 [PASS]
+  nu=0.50 (q=+0.0000): F(a)=[4.0, 4.0, 4.0, 4.0, 4.0, 4.0] [CONSTANT=4], h=0.02 err=0.00e+00 [PASS]
+  nu=1.00 (q=+0.7500): F(a)=[3.38708, 3.61667, 3.83507, 3.94326, 3.98875, 3.99747] [INCREASING], h=0.02 err=1.85e-06 [PASS]
+  nu=2.00 (q=+3.7500): F(a)=[2.68773, 2.84262, 3.33467, 3.73673, 3.94459, 3.98741] [INCREASING], h=0.02 err=9.20e-06 [PASS]
+  nu=5.00 (q=+24.7500): F(a)=[1.97873, 1.98021, 2.15595, 2.84621, 3.66874, 3.91885] [INCREASING], h=0.02 err=5.80e-05 [PASS]
+  Friedrichs nu=0.00: exact_free=5.26894, num_free=5.26861, sup_bound=5.26894, inner_a0.8=3.98650 [PASS]
+  Friedrichs nu=0.25: exact_free=4.51067, num_free=4.51044, sup_bound=4.51067, inner_a0.8=3.98541 [PASS]
+  Friedrichs nu=0.50: exact_free=4.00000, num_free=3.99980, sup_bound=4.00000, inner_a0.8=3.98212 [PASS]
+  Friedrichs nu=1.00: exact_free=3.35231, num_free=3.35214, sup_bound=4.00000, inner_a0.8=3.96904 [PASS]
+  Friedrichs nu=2.00: exact_free=2.68629, num_free=2.68616, sup_bound=4.00000, inner_a0.8=3.91788 [PASS]
+
+ALL_CHECKS_PASSED

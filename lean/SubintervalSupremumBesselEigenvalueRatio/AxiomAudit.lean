@@ -1,0 +1,22 @@
+import SubintervalSupremumBesselEigenvalueRatio
+
+/-!
+# Axiom Audit
+
+Verifies that all public theorems in `SubintervalSupremumBesselEigenvalueRatio`
+use strictly the three standard Lean 4 axioms (`propext`, `Classical.choice`,
+`Quot.sound`), with zero `sorryAx` and zero custom axioms.
+-/
+
+#print axioms SubintervalSupremumBesselEigenvalueRatio.endpoint_squeeze
+#print axioms SubintervalSupremumBesselEigenvalueRatio.no_positive_wall_max
+#print axioms SubintervalSupremumBesselEigenvalueRatio.envelope_bound
+#print axioms SubintervalSupremumBesselEigenvalueRatio.shell_no_stationary
+#print axioms SubintervalSupremumBesselEigenvalueRatio.concave_failure
+#print axioms SubintervalSupremumBesselEigenvalueRatio.wronskian_quotient_neg
+#print axioms SubintervalSupremumBesselEigenvalueRatio.max_ratio_strict_gt_four_not_diagonal
+#print axioms SubintervalSupremumBesselEigenvalueRatio.subinterval_supremum_assembly
+#print axioms SubintervalSupremumBesselEigenvalueRatio.bessel_attractive_uniqueness
+#print axioms SubintervalSupremumBesselEigenvalueRatio.bessel_repulsive_supremum_four
+#print axioms SubintervalSupremumBesselEigenvalueRatio.nu20_finite_step_beats_free
+#print axioms SubintervalSupremumBesselEigenvalueRatio.rational_bracket_ratio_bound

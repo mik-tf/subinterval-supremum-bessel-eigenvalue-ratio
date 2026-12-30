@@ -1,0 +1,25 @@
+FMA_O0=0 FMA_O2=0
+FMA=0 verified via objdump -d
+sha256 O0:    7cf690c5609ccd42f872593578abbc844aacde6ac7d2a1761d74381426a28c19
+sha256 O2:    7cf690c5609ccd42f872593578abbc844aacde6ac7d2a1761d74381426a28c19
+sha256 UBSan: 7cf690c5609ccd42f872593578abbc844aacde6ac7d2a1761d74381426a28c19
+-O0 == -O2 == UBSan byte-identical SHA-256 verified
+C99 zero-libm Q128.256 interval certifier (nu=20, J=80)
+  P(x0=22.5)     in [+0.000557004782559104, +0.000557004782559105] (+)
+  P(z1_lo)       in [+0.000000000000102521, +0.000000000000102522] (+)
+  P(z1_hi)       in [-0.000000000000149218, -0.000000000000149217] (-)
+  P(x_mid=27.7)  in [-0.000006547564269220, -0.000006547564269219] (-)
+  P(z2_lo)       in [-0.000000000000001537, -0.000000000000001536] (-)
+  P(z2_hi)       in [+0.000000000000007915, +0.000000000000007916] (+)
+  m1             in [+0.1388894124, +0.1388894129]
+  m2             in [+0.2127439061, +0.2127439064]
+  R0             in [+1.3895581415, +1.3895581436]
+  m2 - R0*m1     in [+0.0197489915, +0.0197489926] > 0
+PASS: nu=20 counterexample interval certificate verified
+selftest: unsabotaged control PASS (exit 0)
+selftest: sabotaged mutant1_bad_z1_lo REJECTED as expected (exit 1)
+selftest: sabotaged mutant2_low_deg_J10 REJECTED as expected (exit 1)
+selftest: sabotaged mutant3_opposite_slope REJECTED as expected (exit 1)
+selftest: sabotaged mutant4_tight_R_cap REJECTED as expected (exit 1)
+PASS: selftest control + 4/4 sabotage mutants verified
+PASS: all 4 sabotage mutants rejected and unsabotaged control passed
