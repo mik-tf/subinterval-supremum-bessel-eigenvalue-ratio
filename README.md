@@ -2,7 +2,11 @@
 
 Michaël Perreault, ORCID [0009-0003-0017-7658](https://orcid.org/0009-0003-0017-7658), Independent researcher.
 
-Version 1.0, 2026-12-30.
+Version 1.0.1, 2026-12-31.
+
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25837521.svg)](https://doi.org/10.5281/zenodo.25837521)
+
+Archived at [doi:10.5281/zenodo.25837521](https://doi.org/10.5281/zenodo.25837521).
 
 For a regular one-dimensional Schrödinger potential with positive principal Dirichlet eigenvalue, adding nonnegative perturbations can push the eigenvalue ratio at most as high as the largest ratio on a subinterval of the background problem. Applied to the Friedrichs Bessel operator on `(0, 1)`, this yields a sharp order transition at `nu = 1/2` and a certified counterexample to the all-order concave hypothesis at `nu = 20`.
 
@@ -39,7 +43,7 @@ The Lean 4 project (`lean/`) builds cleanly (`lake build`, 6,378 jobs, exit 0) w
 
 ## Cite as
 
-Michaël Perreault, *Universal Subinterval Supremum Principle for One-Dimensional Schrödinger Eigenvalue Ratios and the Sharp Bessel Order Transition*, research paper, version 1.0, 2026. See `CITATION.cff`.
+Michaël Perreault, *Universal Subinterval Supremum Principle for One-Dimensional Schrödinger Eigenvalue Ratios and the Sharp Bessel Order Transition*, research paper, version 1.0.1, 2026. See `CITATION.cff`.
 
 ## Licenses
 

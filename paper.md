@@ -2,7 +2,7 @@
 title: "Universal Subinterval Supremum Principle for One-Dimensional Schrödinger Eigenvalue Ratios and the Sharp Bessel Order Transition"
 description: "Every regular one-dimensional Schrodinger potential with positive principal eigenvalue has nonnegative-perturbation eigenvalue-ratio supremum equal to the free subinterval supremum, yielding a sharp Friedrichs Bessel transition at nu = 1/2 and a certified counterexample at nu = 20."
 author: "Michaël Perreault"
-date: "2026-12-30"
+date: "2026-12-31"
 format: "article"
 mainfont: "Latin Modern Roman"
 mainfontoptions: "SmallCapsFont=Latin Modern Roman Caps"
@@ -29,7 +29,7 @@ Michaël Perreault, ORCID 0009-0003-0017-7658, Independent researcher.
 
 **MSC 2020.** 34L15 (primary); 34B24, 47E05, 81Q10 (secondary).
 
-*Version 1.0, 2026-12-30. Research paper. The text is licensed under CC BY 4.0; the accompanying code is MIT-licensed.*
+*Version 1.0.1, 2026-12-31. DOI: [10.5281/zenodo.25837521](https://doi.org/10.5281/zenodo.25837521). Research paper. The text is licensed under CC BY 4.0; the accompanying code is MIT-licensed.*
 
 ```{=latex}
 \newtheorem{proposition}[theorem]{Proposition}
@@ -405,7 +405,7 @@ We have established the universal subinterval supremum principle $\sup_{V \ge 0}
 
 # Code and data {#sec.code}
 
-This archive holds the Lean 4 project (`lean/`), the zero-libm C99 interval certifier (`code/cert_nu20_interval.c` and `code/run_c99_cert.sh`), Python verification, boundary-scan, and figure scripts (`code/verify_bessel_supremum.py`, `code/verify_boundary_scan.py`, `code/generate_figures.py`), archived verification logs (`results/`), figures (`figures/`), and a non-specialist introduction (`intro/`). Scripts use Python 3 with NumPy, mpmath, and Matplotlib (`make check` runs all checks, `make figures` redraws both figures, `make pdf` compiles the PDFs, and `make lean` builds the Lean 4 project). The code and data are archived at https://github.com/mik-tf/subinterval-supremum-bessel-eigenvalue-ratio; the archived DOI is added in version 1.0.1.
+This archive holds the Lean 4 project (`lean/`), the zero-libm C99 interval certifier (`code/cert_nu20_interval.c` and `code/run_c99_cert.sh`), Python verification, boundary-scan, and figure scripts (`code/verify_bessel_supremum.py`, `code/verify_boundary_scan.py`, `code/generate_figures.py`), archived verification logs (`results/`), figures (`figures/`), and a non-specialist introduction (`intro/`). Scripts use Python 3 with NumPy, mpmath, and Matplotlib (`make check` runs all checks, `make figures` redraws both figures, `make pdf` compiles the PDFs, and `make lean` builds the Lean 4 project). The code and data are archived at https://github.com/mik-tf/subinterval-supremum-bessel-eigenvalue-ratio (DOI: 10.5281/zenodo.25837521).
 
 # Acknowledgements {#sec.ack .unnumbered}
 

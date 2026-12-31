@@ -2,7 +2,7 @@
 title: "Squeezing waves into subintervals: why Bessel order one-half splits eigenvalue ratios"
 description: "A plain-language introduction to the paper: nonnegative barriers on an interval can at most achieve the free subinterval eigenvalue ratio, creating a sharp phase transition at Bessel order one-half."
 author: "Michaël Perreault"
-date: "2026-12-30"
+date: "2026-12-31"
 format: "article"
 mainfont: "Latin Modern Roman"
 mainfontoptions: "SmallCapsFont=Latin Modern Roman Caps"
@@ -25,7 +25,7 @@ header_title: "Squeezing waves into subintervals"
 
 **Keywords.** Schrödinger operators; eigenvalue ratios; Bessel functions; subinterval principle; phase transition.
 
-*Version 1.0, 2026-12-30. This text is licensed under CC BY 4.0.*
+*Version 1.0.1, 2026-12-31. DOI: [10.5281/zenodo.25837521](https://doi.org/10.5281/zenodo.25837521). This text is licensed under CC BY 4.0.*
 
 # The ratio of two tones {#sec.tones}
 
